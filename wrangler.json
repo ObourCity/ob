@@ -1,0 +1,8 @@
+{
+  "name": "smart-site-builder-8d8f690d",
+  "compatibility_date": "2024-04-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true
+  }
+}
